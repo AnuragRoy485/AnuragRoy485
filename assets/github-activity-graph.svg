@@ -1,10 +1,10 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320" role="img" aria-labelledby="title desc">
 <title id="title">Anurag's GitHub Activity Graph</title>
-<desc id="desc">Daily public-profile contributions, 19 Nov - 19 Dec 2026. Total: 524. Source: github.com/AnuragRoy485.</desc>
+<desc id="desc">Daily public-profile contributions, 20 Nov - 20 Dec 2026. Total: 487. Source: github.com/AnuragRoy485.</desc>
 <rect width="1000" height="320" rx="12" fill="#141321"/>
 <g font-family="Segoe UI,Arial,sans-serif" fill="#a9fef7">
 <text x="500" y="32" text-anchor="middle" font-size="21" font-weight="600">Anurag's GitHub Activity Graph</text>
-<text x="500" y="54" text-anchor="middle" font-size="12">19 Nov - 19 Dec 2026 · 524 contributions</text>
+<text x="500" y="54" text-anchor="middle" font-size="12">20 Nov - 20 Dec 2026 · 487 contributions</text>
 <line x1="65" y1="235.0" x2="935" y2="235.0" stroke="#39364d" stroke-width="1"/>
 <text x="53" y="239.0" text-anchor="end" font-size="11">0</text>
 <line x1="65" y1="204.0" x2="935" y2="204.0" stroke="#39364d" stroke-width="1"/>
@@ -17,45 +17,45 @@
 <text x="53" y="115.0" text-anchor="end" font-size="11">80</text>
 <line x1="65" y1="80.0" x2="935" y2="80.0" stroke="#39364d" stroke-width="1"/>
 <text x="53" y="84.0" text-anchor="end" font-size="11">100</text>
-<polygon points="65,235 65,166.80 94,208.65 123,160.60 152,196.25 181,211.75 210,194.70 239,214.85 268,231.90 297,219.50 326,217.95 355,230.35 384,233.45 413,228.80 442,225.70 471,204.00 500,216.40 529,200.90 558,228.80 587,160.60 616,227.25 645,216.40 674,84.65 703,168.35 732,216.40 761,227.25 790,233.45 819,231.90 848,224.15 877,233.45 906,222.60 935,235.00 935,235" fill="#fe428e" opacity="0.12"/>
-<polyline points="65,166.80 94,208.65 123,160.60 152,196.25 181,211.75 210,194.70 239,214.85 268,231.90 297,219.50 326,217.95 355,230.35 384,233.45 413,228.80 442,225.70 471,204.00 500,216.40 529,200.90 558,228.80 587,160.60 616,227.25 645,216.40 674,84.65 703,168.35 732,216.40 761,227.25 790,233.45 819,231.90 848,224.15 877,233.45 906,222.60 935,235.00" fill="none" stroke="#fe428e" stroke-width="3" stroke-linejoin="round"/>
-<circle cx="65" cy="166.80" r="3.5" fill="#f8d847"><title>2026-11-19: 44 contributions</title></circle>
-<text x="65" y="260" text-anchor="middle" font-size="11">19 Nov</text>
-<circle cx="94" cy="208.65" r="3.5" fill="#f8d847"><title>2026-11-20: 17 contributions</title></circle>
-<circle cx="123" cy="160.60" r="3.5" fill="#f8d847"><title>2026-11-21: 48 contributions</title></circle>
-<circle cx="152" cy="196.25" r="3.5" fill="#f8d847"><title>2026-11-22: 25 contributions</title></circle>
-<circle cx="181" cy="211.75" r="3.5" fill="#f8d847"><title>2026-11-23: 15 contributions</title></circle>
-<circle cx="210" cy="194.70" r="3.5" fill="#f8d847"><title>2026-11-24: 26 contributions</title></circle>
-<text x="210" y="260" text-anchor="middle" font-size="11">24 Nov</text>
-<circle cx="239" cy="214.85" r="3.5" fill="#f8d847"><title>2026-11-25: 13 contributions</title></circle>
-<circle cx="268" cy="231.90" r="3.5" fill="#f8d847"><title>2026-11-26: 2 contributions</title></circle>
-<circle cx="297" cy="219.50" r="3.5" fill="#f8d847"><title>2026-11-27: 10 contributions</title></circle>
-<circle cx="326" cy="217.95" r="3.5" fill="#f8d847"><title>2026-11-28: 11 contributions</title></circle>
-<circle cx="355" cy="230.35" r="3.5" fill="#f8d847"><title>2026-11-29: 3 contributions</title></circle>
-<text x="355" y="260" text-anchor="middle" font-size="11">29 Nov</text>
-<circle cx="384" cy="233.45" r="3.5" fill="#f8d847"><title>2026-11-30: 1 contributions</title></circle>
-<circle cx="413" cy="228.80" r="3.5" fill="#f8d847"><title>2026-12-01: 4 contributions</title></circle>
-<circle cx="442" cy="225.70" r="3.5" fill="#f8d847"><title>2026-12-02: 6 contributions</title></circle>
-<circle cx="471" cy="204.00" r="3.5" fill="#f8d847"><title>2026-12-03: 20 contributions</title></circle>
-<circle cx="500" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-04: 12 contributions</title></circle>
-<text x="500" y="260" text-anchor="middle" font-size="11">04 Dec</text>
-<circle cx="529" cy="200.90" r="3.5" fill="#f8d847"><title>2026-12-05: 22 contributions</title></circle>
-<circle cx="558" cy="228.80" r="3.5" fill="#f8d847"><title>2026-12-06: 4 contributions</title></circle>
-<circle cx="587" cy="160.60" r="3.5" fill="#f8d847"><title>2026-12-07: 48 contributions</title></circle>
-<circle cx="616" cy="227.25" r="3.5" fill="#f8d847"><title>2026-12-08: 5 contributions</title></circle>
-<circle cx="645" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-09: 12 contributions</title></circle>
-<text x="645" y="260" text-anchor="middle" font-size="11">09 Dec</text>
-<circle cx="674" cy="84.65" r="3.5" fill="#f8d847"><title>2026-12-10: 97 contributions</title></circle>
-<circle cx="703" cy="168.35" r="3.5" fill="#f8d847"><title>2026-12-11: 43 contributions</title></circle>
-<circle cx="732" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-12: 12 contributions</title></circle>
-<circle cx="761" cy="227.25" r="3.5" fill="#f8d847"><title>2026-12-13: 5 contributions</title></circle>
-<circle cx="790" cy="233.45" r="3.5" fill="#f8d847"><title>2026-12-14: 1 contributions</title></circle>
-<text x="790" y="260" text-anchor="middle" font-size="11">14 Dec</text>
-<circle cx="819" cy="231.90" r="3.5" fill="#f8d847"><title>2026-12-15: 2 contributions</title></circle>
-<circle cx="848" cy="224.15" r="3.5" fill="#f8d847"><title>2026-12-16: 7 contributions</title></circle>
-<circle cx="877" cy="233.45" r="3.5" fill="#f8d847"><title>2026-12-17: 1 contributions</title></circle>
-<circle cx="906" cy="222.60" r="3.5" fill="#f8d847"><title>2026-12-18: 8 contributions</title></circle>
-<circle cx="935" cy="235.00" r="3.5" fill="#f8d847"><title>2026-12-19: 0 contributions</title></circle>
-<text x="935" y="260" text-anchor="middle" font-size="11">19 Dec</text>
+<polygon points="65,235 65,208.65 94,160.60 123,196.25 152,211.75 181,194.70 210,214.85 239,231.90 268,219.50 297,217.95 326,230.35 355,233.45 384,228.80 413,225.70 442,204.00 471,216.40 500,200.90 529,228.80 558,160.60 587,227.25 616,216.40 645,84.65 674,168.35 703,216.40 732,227.25 761,233.45 790,231.90 819,224.15 848,233.45 877,222.60 906,231.90 935,227.25 935,235" fill="#fe428e" opacity="0.12"/>
+<polyline points="65,208.65 94,160.60 123,196.25 152,211.75 181,194.70 210,214.85 239,231.90 268,219.50 297,217.95 326,230.35 355,233.45 384,228.80 413,225.70 442,204.00 471,216.40 500,200.90 529,228.80 558,160.60 587,227.25 616,216.40 645,84.65 674,168.35 703,216.40 732,227.25 761,233.45 790,231.90 819,224.15 848,233.45 877,222.60 906,231.90 935,227.25" fill="none" stroke="#fe428e" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="65" cy="208.65" r="3.5" fill="#f8d847"><title>2026-11-20: 17 contributions</title></circle>
+<text x="65" y="260" text-anchor="middle" font-size="11">20 Nov</text>
+<circle cx="94" cy="160.60" r="3.5" fill="#f8d847"><title>2026-11-21: 48 contributions</title></circle>
+<circle cx="123" cy="196.25" r="3.5" fill="#f8d847"><title>2026-11-22: 25 contributions</title></circle>
+<circle cx="152" cy="211.75" r="3.5" fill="#f8d847"><title>2026-11-23: 15 contributions</title></circle>
+<circle cx="181" cy="194.70" r="3.5" fill="#f8d847"><title>2026-11-24: 26 contributions</title></circle>
+<circle cx="210" cy="214.85" r="3.5" fill="#f8d847"><title>2026-11-25: 13 contributions</title></circle>
+<text x="210" y="260" text-anchor="middle" font-size="11">25 Nov</text>
+<circle cx="239" cy="231.90" r="3.5" fill="#f8d847"><title>2026-11-26: 2 contributions</title></circle>
+<circle cx="268" cy="219.50" r="3.5" fill="#f8d847"><title>2026-11-27: 10 contributions</title></circle>
+<circle cx="297" cy="217.95" r="3.5" fill="#f8d847"><title>2026-11-28: 11 contributions</title></circle>
+<circle cx="326" cy="230.35" r="3.5" fill="#f8d847"><title>2026-11-29: 3 contributions</title></circle>
+<circle cx="355" cy="233.45" r="3.5" fill="#f8d847"><title>2026-11-30: 1 contributions</title></circle>
+<text x="355" y="260" text-anchor="middle" font-size="11">30 Nov</text>
+<circle cx="384" cy="228.80" r="3.5" fill="#f8d847"><title>2026-12-01: 4 contributions</title></circle>
+<circle cx="413" cy="225.70" r="3.5" fill="#f8d847"><title>2026-12-02: 6 contributions</title></circle>
+<circle cx="442" cy="204.00" r="3.5" fill="#f8d847"><title>2026-12-03: 20 contributions</title></circle>
+<circle cx="471" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-04: 12 contributions</title></circle>
+<circle cx="500" cy="200.90" r="3.5" fill="#f8d847"><title>2026-12-05: 22 contributions</title></circle>
+<text x="500" y="260" text-anchor="middle" font-size="11">05 Dec</text>
+<circle cx="529" cy="228.80" r="3.5" fill="#f8d847"><title>2026-12-06: 4 contributions</title></circle>
+<circle cx="558" cy="160.60" r="3.5" fill="#f8d847"><title>2026-12-07: 48 contributions</title></circle>
+<circle cx="587" cy="227.25" r="3.5" fill="#f8d847"><title>2026-12-08: 5 contributions</title></circle>
+<circle cx="616" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-09: 12 contributions</title></circle>
+<circle cx="645" cy="84.65" r="3.5" fill="#f8d847"><title>2026-12-10: 97 contributions</title></circle>
+<text x="645" y="260" text-anchor="middle" font-size="11">10 Dec</text>
+<circle cx="674" cy="168.35" r="3.5" fill="#f8d847"><title>2026-12-11: 43 contributions</title></circle>
+<circle cx="703" cy="216.40" r="3.5" fill="#f8d847"><title>2026-12-12: 12 contributions</title></circle>
+<circle cx="732" cy="227.25" r="3.5" fill="#f8d847"><title>2026-12-13: 5 contributions</title></circle>
+<circle cx="761" cy="233.45" r="3.5" fill="#f8d847"><title>2026-12-14: 1 contributions</title></circle>
+<circle cx="790" cy="231.90" r="3.5" fill="#f8d847"><title>2026-12-15: 2 contributions</title></circle>
+<text x="790" y="260" text-anchor="middle" font-size="11">15 Dec</text>
+<circle cx="819" cy="224.15" r="3.5" fill="#f8d847"><title>2026-12-16: 7 contributions</title></circle>
+<circle cx="848" cy="233.45" r="3.5" fill="#f8d847"><title>2026-12-17: 1 contributions</title></circle>
+<circle cx="877" cy="222.60" r="3.5" fill="#f8d847"><title>2026-12-18: 8 contributions</title></circle>
+<circle cx="906" cy="231.90" r="3.5" fill="#f8d847"><title>2026-12-19: 2 contributions</title></circle>
+<circle cx="935" cy="227.25" r="3.5" fill="#f8d847"><title>2026-12-20: 5 contributions</title></circle>
+<text x="935" y="260" text-anchor="middle" font-size="11">20 Dec</text>
 <text x="500" y="294" text-anchor="middle" font-size="11">Daily contributions · github.com/AnuragRoy485</text>
 </g></svg>
