@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" width="1000" height="360" role="img" aria-label="Domain matrix: Web Engineering Advanced, Cybersecurity Proficient, Intelligence Tools Advanced, Data and APIs Intermediate, Automation Proficient">
+  <defs>
+    <linearGradient id="mp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#080d1c"/>
+      <stop offset="100%" stop-color="#0d0a24"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="358" rx="14" fill="url(#mp)" stroke="#1e2a44"/>
+  <g fill="none" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="2">
+    <path d="M24 42V24H42"/>
+    <path d="M958 24H976V42"/>
+    <path d="M24 318V336H42"/>
+    <path d="M958 336H976V318"/>
+  </g>
+  <text x="44" y="52" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="3" fill="#00E5FF">// CAPABILITY MATRIX</text>
+  <line x1="44" y1="66" x2="970" y2="66" stroke="#1e2a44"/>
+  <g>
+    <text x="44" y="96" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Web Engineering</text>
+    <text x="286" y="96" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Frontend Architecture · Backend APIs · Full-Stack Apps</text>
+    <rect x="726" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="741" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="756" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="771" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="786" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="801" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="816" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="831" y="89" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="846" y="89" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="89" width="11" height="7" rx="1.5" fill="#1b2540"/>
+    <rect x="882" y="82" width="102" height="20" rx="10" fill="#00E5FF" opacity="0.14"/>
+    <text x="933" y="96" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#00E5FF">ADVANCED</text>
+  </g>
+  <line x1="44" y1="118" x2="970" y2="118" stroke="#1e2a44" stroke-width="1"/>
+  <g>
+    <text x="44" y="146" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Cybersecurity</text>
+    <text x="286" y="146" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">OSINT · Threat Analysis · Digital Forensics</text>
+    <rect x="726" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="741" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="756" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="771" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="786" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="801" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="816" y="139" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="831" y="139" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="139" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="139" width="11" height="7" rx="1.5" fill="#1b2540"/>
+    <rect x="882" y="132" width="102" height="20" rx="10" fill="#7C4DFF" opacity="0.14"/>
+    <text x="933" y="146" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#7C4DFF">PROFICIENT</text>
+  </g>
+  <line x1="44" y1="168" x2="970" y2="168" stroke="#1e2a44" stroke-width="1"/>
+  <g>
+    <text x="44" y="196" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Intelligence Tools</text>
+    <text x="286" y="196" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">OSINT Automation · Data Correlation · LEA Platforms</text>
+    <rect x="726" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="741" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="756" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="771" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="786" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="801" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="816" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="831" y="189" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="846" y="189" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="189" width="11" height="7" rx="1.5" fill="#1b2540"/>
+    <rect x="882" y="182" width="102" height="20" rx="10" fill="#00E5FF" opacity="0.14"/>
+    <text x="933" y="196" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#00E5FF">ADVANCED</text>
+  </g>
+  <line x1="44" y1="218" x2="970" y2="218" stroke="#1e2a44" stroke-width="1"/>
+  <g>
+    <text x="44" y="246" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Data &amp; APIs</text>
+    <text x="286" y="246" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Visualization · Integration · Pipeline Design</text>
+    <rect x="726" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="741" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="756" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="771" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="786" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="801" y="239" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="816" y="239" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="831" y="239" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="239" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="239" width="11" height="7" rx="1.5" fill="#1b2540"/>
+    <rect x="882" y="232" width="102" height="20" rx="10" fill="#F8D847" opacity="0.14"/>
+    <text x="933" y="246" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#F8D847">INTERMEDIATE</text>
+  </g>
+  <line x1="44" y1="268" x2="970" y2="268" stroke="#1e2a44" stroke-width="1"/>
+  <g>
+    <text x="44" y="296" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Automation</text>
+    <text x="286" y="296" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Scripting · Tool Development · Workflow Bots</text>
+    <rect x="726" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="741" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="756" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="771" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="786" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="801" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="816" y="289" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="831" y="289" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="289" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="289" width="11" height="7" rx="1.5" fill="#1b2540"/>
+    <rect x="882" y="282" width="102" height="20" rx="10" fill="#7C4DFF" opacity="0.14"/>
+    <text x="933" y="296" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#7C4DFF">PROFICIENT</text>
+  </g>
+</svg>

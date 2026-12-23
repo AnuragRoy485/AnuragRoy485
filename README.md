@@ -1,28 +1,32 @@
-<div align="center">
-
-<!-- HERO BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0a0f,50:001f3f,100:003366&height=200&section=header&text=ANURAG%20ROY&fontSize=72&fontColor=00d4ff&fontAlignY=45&desc=Cyber%20Intelligence%20%7C%20Web%20Engineering%20%7C%20Digital%20Forensics&descSize=16&descAlignY=68&descColor=7ecfff" />
-
-</div>
-
----
+<!-- ══════════════════════════════════════════════════════════════════════════
+     ANURAG ROY — GitHub Profile README
+     Look pass only: every section, widget, link and stat is unchanged.
+     ══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-```
-╔══════════════════════════════════════════════════════════════╗
-║  > SYSTEM IDENTITY: ANURAG ROY                               ║
-║  > ROLE: Web Engineer · OSINT Architect · Cyber Strategist   ║
-║  > STATUS: Building a Cyber-Safe Bharat                      ║
-║  > CLEARANCE: FOUNDER — INFORMER TOOL                        ║
-╚══════════════════════════════════════════════════════════════╝
-```
+<img width="100%" src="./assets/hero.svg" alt="Anurag Roy" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00D4FF&center=true&vCenter=true&repeat=true&width=700&lines=Full-Stack+Web+Developer+%7C+3%2B+Years;OSINT+%26+Cyber+Intelligence+Specialist;Founder+%40+INFORMER+TOOL;SQL+%7C+C%2B%2B+%7C+JS+%7C+OSINT+Analysis;Swadeshi+Tech+for+Law+Enforcement" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&lines=Full-Stack+Web+Developer+%7C+3%2B+Years;OSINT+%26+Cyber+Intelligence+Specialist;Founder+%40+INFORMER+TOOL;SQL+%7C+C%2B%2B+%7C+JS+%7C+OSINT+Analysis;Swadeshi+Tech+for+Law+Enforcement" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/BASE-INDIA-FF2E88?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Base" />
+<img src="https://img.shields.io/badge/FOCUS-OSINT_%26_CYBER-7C4DFF?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
+<img src="https://img.shields.io/badge/MISSION-INFORMER_TOOL-00E5FF?style=for-the-badge&logo=shieldsdotio&logoColor=black" alt="Mission" />
+<img src="https://img.shields.io/badge/OPEN_TO-COLLAB-F8D847?style=for-the-badge&logo=handshake&logoColor=black" alt="Open to" />
+
+<br/>
+
+<img width="100%" src="./assets/divider.svg" alt="" />
 
 </div>
 
----
+<div align="center">
+
+<img width="100%" src="./assets/terminal.svg" alt="System identity: Anurag Roy, Web Engineer, OSINT Architect, Cyber Strategist" />
+
+</div>
 
 ## ⚡ `whoami`
 
@@ -54,47 +58,42 @@ links:
   email: "anuragroy485@gmail.com"
 ```
 
----
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 ## 🛡️ INFORMER TOOL — *Flagship Project*
 
 <div align="center">
 
-```
- ██╗███╗   ██╗███████╗ ██████╗ ██████╗ ███╗   ███╗███████╗██████╗ 
- ██║████╗  ██║██╔════╝██╔═══██╗██╔══██╗████╗ ████║██╔════╝██╔══██╗
- ██║██╔██╗ ██║█████╗  ██║   ██║██████╔╝██╔████╔██║█████╗  ██████╔╝
- ██║██║╚██╗██║██╔══╝  ██║   ██║██╔══██╗██║╚██╔╝██║██╔══╝  ██╔══██╗
- ██║██║ ╚████║██║     ╚██████╔╝██║  ██║██║ ╚═╝ ██║███████╗██║  ██║
- ╚═╝╚═╝  ╚═══╝╚═╝      ╚═════╝ ╚═╝  ╚═╝╚═╝     ╚═╝╚══════╝╚═╝  ╚═╝
-```
-
-</div>
-
-> **India's Indigenous Cyber Intelligence Platform** — Built for Law Enforcement Agencies
+<img width="100%" src="./assets/informer.svg" alt="INFORMER TOOL - India's Indigenous Cyber Intelligence Platform" />
 
 | Module | Capability | Status |
-|--------|-----------|--------|
-| **Mobile Intelligence** | OSINT-based lookup & correlation | Live |
-| **Vehicle Intelligence** | Registration & forensic tracing | Live |
-| **Aadhaar Correlation** | Identity mapping & verification | Live |
-| **UPI Intelligence** | Financial trail & fraud analysis | Live |
+|:-------|:-----------|:------:|
+| **Mobile Intelligence** | OSINT-based lookup & correlation | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
+| **Vehicle Intelligence** | Registration & forensic tracing | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
+| **Aadhaar Correlation** | Identity mapping & verification | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
+| **UPI Intelligence** | Financial trail & fraud analysis | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
 
-<div align="center">
-
-**[Visit INFORMER TOOL](https://informertool.in/)**
+[![Enter INFORMER TOOL](https://img.shields.io/badge/ENTER-informertool.in-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://informertool.in/)
 
 *"Swadeshi Intelligence for a Cyber-Safe Bharat"*
 
 </div>
 
----
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 ## 🧰 Tech Arsenal
 
 <div align="center">
 
-### Languages & Core
+`LANGUAGES & CORE`
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -109,7 +108,8 @@ links:
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-### Frameworks & Platforms
+`FRAMEWORKS & PLATFORMS`
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
@@ -118,7 +118,8 @@ links:
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-### Cloud, Tools & Design
+`CLOUD, TOOLS & DESIGN`
+
 ![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
@@ -128,8 +129,11 @@ links:
 
 </div>
 
----
----
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 ## 🐍 Contribution Activity
 
@@ -152,7 +156,6 @@ links:
 
 </div>
 
----
 ## 📊 GitHub Stats
 
 <div align="center">
@@ -161,31 +164,23 @@ links:
 [![Profile Views](https://komarev.com/ghpvc/?username=AnuragRoy485&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/AnuragRoy485)
 [![Years](https://img.shields.io/badge/Experience-3%2B_Years-00d4ff?style=for-the-badge&logo=codepen&logoColor=white)](https://github.com/AnuragRoy485)
 
-</div>
-
-<div align="center">
-
 [![Anurag's GitHub Activity Graph](./assets/github-activity-graph.svg)](https://github.com/AnuragRoy485)
 
 </div>
 
----
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 ## 🎯 Domain Matrix
 
 <div align="center">
 
-| Domain | Focus Areas | Level |
-|--------|------------|-------|
-| **Web Engineering** | Frontend Architecture · Backend APIs · Full-Stack Apps | `████████░░` Advanced |
-| **Cybersecurity** | OSINT · Threat Analysis · Digital Forensics | `███████░░░` Proficient |
-| **Intelligence Tools** | OSINT Automation · Data Correlation · LEA Platforms | `████████░░` Advanced |
-| **Data & APIs** | Visualization · Integration · Pipeline Design | `██████░░░░` Intermediate |
-| **Automation** | Scripting · Tool Development · Workflow Bots | `███████░░░` Proficient |
+<img width="100%" src="./assets/matrix.svg" alt="Domain matrix: Web Engineering Advanced, Cybersecurity Proficient, Intelligence Tools Advanced, Data and APIs Intermediate, Automation Proficient" />
 
 </div>
-
----
 
 ## 🏅 Achievements
 
@@ -195,13 +190,17 @@ links:
 
 </div>
 
----
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anuragroy.tech-00d4ff?style=for-the-badge&logo=safari&logoColor=white)](https://anuragroy.tech)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anuragroy.tech-00E5FF?style=for-the-badge&logo=safari&logoColor=black)](https://anuragroy.tech)
 [![Email](https://img.shields.io/badge/Email-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragroy485@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnuragRoy485)
 [![Twitter](https://img.shields.io/badge/X-AnuragRoy485-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnuragRoy485)
@@ -210,20 +209,16 @@ links:
 
 </div>
 
----
+<br/>
 
 <div align="center">
 
-```
-┌─────────────────────────────────────────────────────────────┐
-│                                                             │
-│   "Code not just to create — but to contribute,            │
-│         secure, and empower."                               │
-│                                                             │
-│                                        — Anurag Roy         │
-└─────────────────────────────────────────────────────────────┘
-```
+*"Code not just to create — but to contribute, secure, and empower."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:003366,100:0a0a0f&height=100&section=footer&text=On+a+Mission+to+Build+a+Cyber-Safe+Bharat&fontSize=14&fontColor=00d4ff&fontAlignY=65" width="100%" />
+**— Anurag Roy**
+
+<br/>
+
+<img width="100%" src="./assets/footer.svg" alt="On a Mission to Build a Cyber-Safe Bharat" />
 
 </div>
