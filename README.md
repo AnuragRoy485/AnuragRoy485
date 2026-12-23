@@ -1,7 +1,7 @@
 <!-- ══════════════════════════════════════════════════════════════════════════
      ANURAG ROY — GitHub Profile README (v3)
      OSINT & geopolitical intelligence + software engineering framing.
-     INFORMER TOOL removed; open-source repositories featured instead.
+     Flagship open-source repositories featured instead of a project banner.
      Activity, stats, snake, achievements and connect links unchanged.
      ══════════════════════════════════════════════════════════════════════════ -->
 
