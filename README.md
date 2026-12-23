@@ -132,7 +132,7 @@ Know who is coming. RSVPs, arrival times, meals and live headcount for any occas
 
 <div align="center">
 
-<a href="https://github.com/AnuragRoy485?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL-120_REPOSITORIES-7C4DFF?style=for-the-badge" alt="All repositories" /></a>
+<a href="https://github.com/AnuragRoy485?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL-REPOSITORIES-7C4DFF?style=for-the-badge" alt="All repositories" /></a>
 
 </div>
 
