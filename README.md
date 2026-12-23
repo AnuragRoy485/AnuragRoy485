@@ -1,19 +1,21 @@
 <!-- ══════════════════════════════════════════════════════════════════════════
-     ANURAG ROY — GitHub Profile README
-     Look pass only: every section, widget, link and stat is unchanged.
+     ANURAG ROY — GitHub Profile README (v3)
+     OSINT & geopolitical intelligence + software engineering framing.
+     INFORMER TOOL removed; open-source repositories featured instead.
+     Activity, stats, snake, achievements and connect links unchanged.
      ══════════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
 
-<img width="100%" src="./assets/hero.svg" alt="Anurag Roy" />
+<img width="100%" src="./assets/hero.svg" alt="Anurag Roy — OSINT & Geopolitical Intelligence, Software Engineering" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&repeat=true&width=700&lines=Full-Stack+Web+Developer+%7C+3%2B+Years;OSINT+%26+Cyber+Intelligence+Specialist;Founder+%40+INFORMER+TOOL;SQL+%7C+C%2B%2B+%7C+JS+%7C+OSINT+Analysis;Swadeshi+Tech+for+Law+Enforcement" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&repeat=true&width=760&lines=OSINT+%26+Geopolitical+Intelligence;Full-Stack+Software+Engineer;Threat+Intel+%7C+DFIR+%7C+Geopolitics;Python+%7C+TypeScript+%7C+Next.js+%7C+SQL;Building+Open-Source+Intelligence+Tooling" alt="Typing SVG" />
 
 <br/>
 
 <img src="https://img.shields.io/badge/BASE-INDIA-FF2E88?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Base" />
-<img src="https://img.shields.io/badge/FOCUS-OSINT_%26_CYBER-7C4DFF?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
-<img src="https://img.shields.io/badge/MISSION-INFORMER_TOOL-00E5FF?style=for-the-badge&logo=shieldsdotio&logoColor=black" alt="Mission" />
+<img src="https://img.shields.io/badge/FOCUS-OSINT_%26_GEOPOLITICS-7C4DFF?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER-00E5FF?style=for-the-badge&logo=codeforces&logoColor=black" alt="Role" />
 <img src="https://img.shields.io/badge/OPEN_TO-COLLAB-F8D847?style=for-the-badge&logo=handshake&logoColor=black" alt="Open to" />
 
 <br/>
@@ -24,7 +26,7 @@
 
 <div align="center">
 
-<img width="100%" src="./assets/terminal.svg" alt="System identity: Anurag Roy, Web Engineer, OSINT Architect, Cyber Strategist" />
+<img width="100%" src="./assets/terminal.svg" alt="System identity: Anurag Roy, OSINT and geopolitical intelligence analyst, software engineer" />
 
 </div>
 
@@ -34,13 +36,20 @@
 identity:
   name: "Anurag Roy"
   alias: "AnuragRoy485"
-  base: "India"
+  base: "Kolkata, India"
+  role: "OSINT & Geopolitical Intelligence · Software Engineer"
   experience: "3+ Years of Code & Craft"
 
-mission:
-  current: "Building INFORMER TOOL"
-  url: "https://informertool.in"
-  focus: "Swadeshi Cyber Intelligence for LEAs"
+domains:
+  - OSINT collection, verification & link analysis
+  - Geopolitical & information-warfare monitoring
+  - Threat intelligence, DFIR & digital forensics
+  - Full-stack product engineering (web · APIs · data)
+  - AI & automation for intelligence workflows
+
+building:
+  - "Open-source OSINT & security tooling — featured below"
+  - "Intelligence platforms for monitoring, analysis & reporting"
 
 learning:
   - SQL & Advanced Database Architecture
@@ -49,9 +58,9 @@ learning:
   - OSINT Automation & Analysis
 
 open_to:
-  - Collaborations in HTML · CSS · JS · Python · Java
-  - Cybersecurity Research Projects
-  - OSINT & Digital Forensics Tools
+  - OSINT, intelligence & security research collaborations
+  - Software engineering & full-stack roles
+  - Cybersecurity research projects
 
 links:
   portfolio: "anuragroy.tech"
@@ -64,24 +73,115 @@ links:
 
 </div>
 
-## 🛡️ INFORMER TOOL — *Flagship Project*
+## 🚀 Selected Repositories
+
+*Open-source work. Star and commit counts are live badges from GitHub.*
+
+<table>
+<tr>
+<td width="33%" valign="top" align="left">
+
+<h3><a href="https://github.com/AnuragRoy485/Sleuth">Sleuth</a></h3>
+
+<b>Secrets &amp; API-key scanner</b><br/>
+<sub>Python · MIT · SARIF</sub>
+
+Finds hardcoded secrets, tokens, private keys and high-entropy strings in a codebase. 30+ rules for AWS, GitHub, Slack, Stripe, Google and Twilio, entropy analysis, and SARIF output for GitHub Code Scanning.
+
+<a href="https://github.com/AnuragRoy485/Sleuth"><img src="https://img.shields.io/github/stars/AnuragRoy485/Sleuth?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/Sleuth/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Sleuth?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+
+</td>
+<td width="33%" valign="top" align="left">
+
+<h3><a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit">Telegram-OSINT-Toolkit</a></h3>
+
+<b>Telegram intelligence collection</b><br/>
+<sub>Python · Telethon · SQLite</sub>
+
+OSINT toolkit for Telegram: bulk keyword search across chats, chat export, member enumeration, proxy and Tor support, results stored in SQLite for analysis. Built for cyber-security and intelligence work.
+
+<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit"><img src="https://img.shields.io/github/stars/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+
+</td>
+<td width="33%" valign="top" align="left">
+
+<h3><a href="https://github.com/AnuragRoy485/hazir">Hazir</a></h3>
+
+<b>Event RSVP &amp; guest platform</b><br/>
+<sub>JavaScript · Supabase · Live product</sub>
+
+Know who is coming. RSVPs, arrival times, meals and live headcount for any occasion, with guest lists, deadlines, QR check-in and exports. Running in production at <a href="https://www.hazir.live/">hazir.live</a>.
+
+<a href="https://github.com/AnuragRoy485/hazir"><img src="https://img.shields.io/github/stars/AnuragRoy485/hazir?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/hazir/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/hazir?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+
+</td>
+</tr>
+</table>
+
+### More open source
+
+| Repository | What it does | Stack | Stars |
+|:-----------|:-------------|:------|:-----:|
+| **[DarkOwl](https://github.com/AnuragRoy485/DarkOwl)** | Crypto forensics tooling for wallet and transaction analysis | `JavaScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/DarkOwl?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/DarkOwl) |
+| **[SynQubep](https://github.com/AnuragRoy485/SynQubep)** | Screen sharing and real-time chat over WebRTC | `TypeScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/SynQubep?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/SynQubep) |
+| **[setu](https://github.com/AnuragRoy485/setu)** | Self-hosted WireGuard VPN in one command: cloud deploy, QR onboarding, ad-blocking DNS, web panel | `Python` `MIT` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/setu?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/setu) |
+| **[Crypto_Currency_ML_Project](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project)** | ML classifier for wallet address types (BTC, Ethereum and others) | `Python` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/Crypto_Currency_ML_Project?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project) |
 
 <div align="center">
 
-<img width="100%" src="./assets/informer.svg" alt="INFORMER TOOL - India's Indigenous Cyber Intelligence Platform" />
-
-| Module | Capability | Status |
-|:-------|:-----------|:------:|
-| **Mobile Intelligence** | OSINT-based lookup & correlation | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
-| **Vehicle Intelligence** | Registration & forensic tracing | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
-| **Aadhaar Correlation** | Identity mapping & verification | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
-| **UPI Intelligence** | Financial trail & fraud analysis | ![Live](https://img.shields.io/badge/LIVE-00E5FF?style=flat-square&labelColor=0b1030) |
-
-[![Enter INFORMER TOOL](https://img.shields.io/badge/ENTER-informertool.in-00E5FF?style=for-the-badge&logo=googlechrome&logoColor=black)](https://informertool.in/)
-
-*"Swadeshi Intelligence for a Cyber-Safe Bharat"*
+<a href="https://github.com/AnuragRoy485?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL-120_REPOSITORIES-7C4DFF?style=for-the-badge" alt="All repositories" /></a>
 
 </div>
+
+<div align="center">
+
+<img width="100%" src="./assets/divider.svg" alt="" />
+
+</div>
+
+## 🧭 Focus Areas
+
+<table>
+<tr>
+<td width="50%" valign="top" align="left">
+
+<b>OSINT &amp; Intelligence Analysis</b><br/>
+<sub>Collection · Verification · Link Analysis</sub>
+
+Turning scattered open sources into a verified picture: multi-source collection, source grading, entity and link analysis, and tooling that analysts can actually use at speed.
+
+</td>
+<td width="50%" valign="top" align="left">
+
+<b>Geopolitics &amp; Information Warfare</b><br/>
+<sub>Regional Monitoring · Narrative Analysis</sub>
+
+Tracking events and narratives across regions, separating signal from noise, and building monitoring and reporting pipelines for information-environment work.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="left">
+
+<b>Security Engineering</b><br/>
+<sub>Threat Analysis · DFIR · Secrets Scanning</sub>
+
+Building the defensive side: secrets and key detection, forensic tooling, PII discovery and threat analysis workflows.
+
+</td>
+<td width="50%" valign="top" align="left">
+
+<b>Software Engineering</b><br/>
+<sub>Full-Stack · APIs · Data · Automation</sub>
+
+Shipping products end to end: React and Next.js front ends, Node and Python back ends, SQL and Redis data layers, deployed and maintained on Vercel.
+
+</td>
+</tr>
+</table>
 
 <div align="center">
 
@@ -125,7 +225,7 @@ links:
 ![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
 ![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
 ![Web3](https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
 
 </div>
 
@@ -160,7 +260,7 @@ links:
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnuragRoy485)
+[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge)](https://github.com/AnuragRoy485)
 [![Profile Views](https://komarev.com/ghpvc/?username=AnuragRoy485&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/AnuragRoy485)
 [![Years](https://img.shields.io/badge/Experience-3%2B_Years-00d4ff?style=for-the-badge&logo=codepen&logoColor=white)](https://github.com/AnuragRoy485)
 
@@ -178,7 +278,7 @@ links:
 
 <div align="center">
 
-<img width="100%" src="./assets/matrix.svg" alt="Domain matrix: Web Engineering Advanced, Cybersecurity Proficient, Intelligence Tools Advanced, Data and APIs Intermediate, Automation Proficient" />
+<img width="100%" src="./assets/matrix.svg" alt="Capability matrix: OSINT and intelligence analysis Advanced, Geopolitical and information warfare monitoring Proficient, Software engineering Advanced, Cybersecurity and DFIR Proficient, Data and APIs Intermediate, Automation and AI Proficient" />
 
 </div>
 
@@ -202,7 +302,7 @@ links:
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-anuragroy.tech-00E5FF?style=for-the-badge&logo=safari&logoColor=black)](https://anuragroy.tech)
 [![Email](https://img.shields.io/badge/Email-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragroy485@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/AnuragRoy485)
+[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge)](https://github.com/AnuragRoy485)
 [![Twitter](https://img.shields.io/badge/X-AnuragRoy485-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnuragRoy485)
 [![Instagram](https://img.shields.io/badge/Instagram-itsmeanuragroy-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itsmeanuragroy)
 [![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/495859534074740736)
