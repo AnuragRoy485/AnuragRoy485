@@ -1,30 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="1000" height="228" role="img" aria-label="System identity: Anurag Roy, OSINT and geopolitical intelligence analyst, software engineer, building open-source intelligence tooling.">
   <defs>
     <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080d1c"/>
-      <stop offset="100%" stop-color="#0d0a24"/>
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
     </linearGradient>
     <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#00E5FF" stop-opacity="0.85"/>
-      <stop offset="50%" stop-color="#7C4DFF" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#FF2E88" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.85"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="998" height="226" rx="14" fill="url(#card)" stroke="#1e2a44"/>
+  <rect x="1" y="1" width="998" height="226" rx="14" fill="url(#card)" stroke="#2a2a2a"/>
   <rect x="1" y="1" width="998" height="3" rx="1.5" fill="url(#edge)"/>
   <g>
-    <circle cx="30" cy="26" r="5" fill="#ff5f56"/>
-    <circle cx="50" cy="26" r="5" fill="#ffbd2e"/>
-    <circle cx="70" cy="26" r="5" fill="#27c93f"/>
-    <text x="92" y="31" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#8ea3c0">anurag@bharat — profile.sh</text>
+    <circle cx="30" cy="26" r="5" fill="#ffffff"/>
+    <circle cx="50" cy="26" r="5" fill="#a3a3a3"/>
+    <circle cx="70" cy="26" r="5" fill="#4d4d4d"/>
+    <text x="92" y="31" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12" fill="#9a9a9a">anurag@bharat — profile.sh</text>
   </g>
-  <line x1="1" y1="48" x2="999" y2="48" stroke="#1e2a44"/>
-      <text x="40" y="86" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#00E5FF">&gt; </tspan><tspan fill="#7C4DFF" font-weight="700">SYSTEM IDENTITY:</tspan><tspan fill="#e6edf3"> ANURAG ROY</tspan></text>
-      <text x="40" y="114" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#00E5FF">&gt; </tspan><tspan fill="#7C4DFF" font-weight="700">ROLE:</tspan><tspan fill="#e6edf3"> OSINT &amp; Geopolitical Intelligence · Software Engineer</tspan></text>
-      <text x="40" y="142" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#00E5FF">&gt; </tspan><tspan fill="#7C4DFF" font-weight="700">STACK:</tspan><tspan fill="#e6edf3"> Python · TypeScript · Next.js · SQL · C++</tspan></text>
-      <text x="40" y="170" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#00E5FF">&gt; </tspan><tspan fill="#7C4DFF" font-weight="700">STATUS:</tspan><tspan fill="#e6edf3"> Shipping open-source intelligence tooling</tspan></text>
-  <text x="40" y="226" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#00E5FF">&gt;</text>
-  <rect x="60" y="214" width="9" height="16" fill="#00E5FF">
+  <line x1="1" y1="48" x2="999" y2="48" stroke="#2a2a2a"/>
+      <text x="40" y="86" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#ffffff">&gt; </tspan><tspan fill="#ffffff" font-weight="700">SYSTEM IDENTITY:</tspan><tspan fill="#e6e6e6"> ANURAG ROY</tspan></text>
+      <text x="40" y="114" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#ffffff">&gt; </tspan><tspan fill="#ffffff" font-weight="700">ROLE:</tspan><tspan fill="#e6e6e6"> OSINT &amp; Geopolitical Intelligence · Software Engineer</tspan></text>
+      <text x="40" y="142" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#ffffff">&gt; </tspan><tspan fill="#ffffff" font-weight="700">STACK:</tspan><tspan fill="#e6e6e6"> Python · TypeScript · Next.js · SQL · C++</tspan></text>
+      <text x="40" y="170" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14"><tspan fill="#ffffff">&gt; </tspan><tspan fill="#ffffff" font-weight="700">STATUS:</tspan><tspan fill="#e6e6e6"> Shipping open-source intelligence tooling</tspan></text>
+  <text x="40" y="226" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="14" fill="#ffffff">&gt;</text>
+  <rect x="60" y="214" width="9" height="16" fill="#ffffff">
     <animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.51;1" dur="1.1s" repeatCount="indefinite"/>
   </rect>
 </svg>
