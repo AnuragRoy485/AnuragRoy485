@@ -9,14 +9,14 @@
 
 <img width="100%" src="./assets/hero.svg" alt="Anurag Roy — OSINT & Geopolitical Intelligence, Software Engineering" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&repeat=true&width=760&lines=OSINT+%26+Geopolitical+Intelligence;Full-Stack+Software+Engineer;Threat+Intel+%7C+DFIR+%7C+Geopolitics;Python+%7C+TypeScript+%7C+Next.js+%7C+SQL;Building+Open-Source+Intelligence+Tooling" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=3000&pause=800&color=FFFFFF&center=true&vCenter=true&repeat=true&width=760&lines=OSINT+%26+Geopolitical+Intelligence;Full-Stack+Software+Engineer;Threat+Intel+%7C+DFIR+%7C+Geopolitics;Python+%7C+TypeScript+%7C+Next.js+%7C+SQL;Building+Open-Source+Intelligence+Tooling" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/BASE-INDIA-FF2E88?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Base" />
-<img src="https://img.shields.io/badge/FOCUS-OSINT_%26_GEOPOLITICS-7C4DFF?style=for-the-badge&logo=target&logoColor=white" alt="Focus" />
-<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER-00E5FF?style=for-the-badge&logo=codeforces&logoColor=black" alt="Role" />
-<img src="https://img.shields.io/badge/OPEN_TO-COLLAB-F8D847?style=for-the-badge&logo=handshake&logoColor=black" alt="Open to" />
+<img src="https://img.shields.io/badge/BASE-INDIA-ffffff?style=for-the-badge&logo=googlemaps&logoColor=000000&labelColor=000000" alt="Base" />
+<img src="https://img.shields.io/badge/FOCUS-OSINT_%26_GEOPOLITICS-ffffff?style=for-the-badge&logo=target&logoColor=000000&labelColor=000000" alt="Focus" />
+<img src="https://img.shields.io/badge/ROLE-SOFTWARE_ENGINEER-ffffff?style=for-the-badge&logo=codeforces&logoColor=000000&labelColor=000000" alt="Role" />
+<img src="https://img.shields.io/badge/OPEN_TO-COLLAB-ffffff?style=for-the-badge&logo=handshake&logoColor=000000&labelColor=000000" alt="Open to" />
 
 <br/>
 
@@ -88,8 +88,8 @@ links:
 
 Finds hardcoded secrets, tokens, private keys and high-entropy strings in a codebase. 30+ rules for AWS, GitHub, Slack, Stripe, Google and Twilio, entropy analysis, and SARIF output for GitHub Code Scanning.
 
-<a href="https://github.com/AnuragRoy485/Sleuth"><img src="https://img.shields.io/github/stars/AnuragRoy485/Sleuth?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
-<a href="https://github.com/AnuragRoy485/Sleuth/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Sleuth?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+<a href="https://github.com/AnuragRoy485/Sleuth"><img src="https://img.shields.io/github/stars/AnuragRoy485/Sleuth?style=flat-square&labelColor=000000&color=ffffff" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/Sleuth/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Sleuth?style=flat-square&labelColor=000000&color=ffffff" alt="last commit" /></a>
 
 </td>
 <td width="33%" valign="top" align="left">
@@ -101,8 +101,8 @@ Finds hardcoded secrets, tokens, private keys and high-entropy strings in a code
 
 OSINT toolkit for Telegram: bulk keyword search across chats, chat export, member enumeration, proxy and Tor support, results stored in SQLite for analysis. Built for cyber-security and intelligence work.
 
-<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit"><img src="https://img.shields.io/github/stars/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
-<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit"><img src="https://img.shields.io/github/stars/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=000000&color=ffffff" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/Telegram-OSINT-Toolkit/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/Telegram-OSINT-Toolkit?style=flat-square&labelColor=000000&color=ffffff" alt="last commit" /></a>
 
 </td>
 <td width="33%" valign="top" align="left">
@@ -114,8 +114,8 @@ OSINT toolkit for Telegram: bulk keyword search across chats, chat export, membe
 
 Know who is coming. RSVPs, arrival times, meals and live headcount for any occasion, with guest lists, deadlines, QR check-in and exports. Running in production at <a href="https://www.hazir.live/">hazir.live</a>.
 
-<a href="https://github.com/AnuragRoy485/hazir"><img src="https://img.shields.io/github/stars/AnuragRoy485/hazir?style=flat-square&labelColor=0b1030&color=00E5FF" alt="stars" /></a>
-<a href="https://github.com/AnuragRoy485/hazir/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/hazir?style=flat-square&labelColor=0b1030&color=FF2E88" alt="last commit" /></a>
+<a href="https://github.com/AnuragRoy485/hazir"><img src="https://img.shields.io/github/stars/AnuragRoy485/hazir?style=flat-square&labelColor=000000&color=ffffff" alt="stars" /></a>
+<a href="https://github.com/AnuragRoy485/hazir/commits"><img src="https://img.shields.io/github/last-commit/AnuragRoy485/hazir?style=flat-square&labelColor=000000&color=ffffff" alt="last commit" /></a>
 
 </td>
 </tr>
@@ -125,14 +125,14 @@ Know who is coming. RSVPs, arrival times, meals and live headcount for any occas
 
 | Repository | What it does | Stack | Stars |
 |:-----------|:-------------|:------|:-----:|
-| **[DarkOwl](https://github.com/AnuragRoy485/DarkOwl)** | Crypto forensics tooling for wallet and transaction analysis | `JavaScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/DarkOwl?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/DarkOwl) |
-| **[SynQubep](https://github.com/AnuragRoy485/SynQubep)** | Screen sharing and real-time chat over WebRTC | `TypeScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/SynQubep?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/SynQubep) |
-| **[setu](https://github.com/AnuragRoy485/setu)** | Self-hosted WireGuard VPN in one command: cloud deploy, QR onboarding, ad-blocking DNS, web panel | `Python` `MIT` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/setu?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/setu) |
-| **[Crypto_Currency_ML_Project](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project)** | ML classifier for wallet address types (BTC, Ethereum and others) | `Python` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/Crypto_Currency_ML_Project?style=flat-square&labelColor=0b1030&color=00E5FF)](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project) |
+| **[DarkOwl](https://github.com/AnuragRoy485/DarkOwl)** | Crypto forensics tooling for wallet and transaction analysis | `JavaScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/DarkOwl?style=flat-square&labelColor=000000&color=ffffff)](https://github.com/AnuragRoy485/DarkOwl) |
+| **[SynQubep](https://github.com/AnuragRoy485/SynQubep)** | Screen sharing and real-time chat over WebRTC | `TypeScript` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/SynQubep?style=flat-square&labelColor=000000&color=ffffff)](https://github.com/AnuragRoy485/SynQubep) |
+| **[setu](https://github.com/AnuragRoy485/setu)** | Self-hosted WireGuard VPN in one command: cloud deploy, QR onboarding, ad-blocking DNS, web panel | `Python` `MIT` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/setu?style=flat-square&labelColor=000000&color=ffffff)](https://github.com/AnuragRoy485/setu) |
+| **[Crypto_Currency_ML_Project](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project)** | ML classifier for wallet address types (BTC, Ethereum and others) | `Python` | [![stars](https://img.shields.io/github/stars/AnuragRoy485/Crypto_Currency_ML_Project?style=flat-square&labelColor=000000&color=ffffff)](https://github.com/AnuragRoy485/Crypto_Currency_ML_Project) |
 
 <div align="center">
 
-<a href="https://github.com/AnuragRoy485?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL-REPOSITORIES-7C4DFF?style=for-the-badge" alt="All repositories" /></a>
+<a href="https://github.com/AnuragRoy485?tab=repositories"><img src="https://img.shields.io/badge/BROWSE_ALL-REPOSITORIES-ffffff?style=for-the-badge" alt="All repositories" /></a>
 
 </div>
 
@@ -195,37 +195,37 @@ Shipping products end to end: React and Next.js front ends, Node and Python back
 
 `LANGUAGES & CORE`
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-ffffff?style=for-the-badge&logo=html5&logoColor=000000)
+![CSS3](https://img.shields.io/badge/CSS3-ffffff?style=for-the-badge&logo=css3&logoColor=000000)
+![JavaScript](https://img.shields.io/badge/JavaScript-ffffff?style=for-the-badge&logo=javascript&logoColor=000000)
+![TypeScript](https://img.shields.io/badge/TypeScript-ffffff?style=for-the-badge&logo=typescript&logoColor=000000)
+![Python](https://img.shields.io/badge/Python-ffffff?style=for-the-badge&logo=python&logoColor=000000)
+![Java](https://img.shields.io/badge/Java-ffffff?style=for-the-badge&logo=openjdk&logoColor=000000)
+![C++](https://img.shields.io/badge/C++-ffffff?style=for-the-badge&logo=c%2B%2B&logoColor=000000)
+![SQL](https://img.shields.io/badge/SQL-ffffff?style=for-the-badge&logo=mysql&logoColor=000000)
+![Git](https://img.shields.io/badge/Git-ffffff?style=for-the-badge&logo=git&logoColor=000000)
+![Vercel](https://img.shields.io/badge/Vercel-ffffff?style=for-the-badge&logo=vercel&logoColor=000000)
+![MongoDB](https://img.shields.io/badge/MongoDB-ffffff?style=for-the-badge&logo=mongodb&logoColor=000000)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-ffffff?style=for-the-badge&logo=postgresql&logoColor=000000)
 
 `FRAMEWORKS & PLATFORMS`
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/badge/React-ffffff?style=for-the-badge&logo=react&logoColor=000000)
+![Next.js](https://img.shields.io/badge/Next.js-ffffff?style=for-the-badge&logo=nextdotjs&logoColor=000000)
+![Node.js](https://img.shields.io/badge/Node.js-ffffff?style=for-the-badge&logo=nodedotjs&logoColor=000000)
+![NestJS](https://img.shields.io/badge/NestJS-ffffff?style=for-the-badge&logo=nestjs&logoColor=000000)
+![Django](https://img.shields.io/badge/Django-ffffff?style=for-the-badge&logo=django&logoColor=000000)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind-ffffff?style=for-the-badge&logo=tailwindcss&logoColor=000000)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-ffffff?style=for-the-badge&logo=bootstrap&logoColor=000000)
 
 `CLOUD, TOOLS & DESIGN`
 
-![Heroku](https://img.shields.io/badge/Heroku-430098?style=for-the-badge&logo=heroku&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white)
-![After Effects](https://img.shields.io/badge/After_Effects-9999FF?style=for-the-badge&logo=adobeaftereffects&logoColor=white)
-![Web3](https://img.shields.io/badge/Web3-F16822?style=for-the-badge&logo=web3dotjs&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge)
+![Heroku](https://img.shields.io/badge/Heroku-ffffff?style=for-the-badge&logo=heroku&logoColor=000000)
+![Oracle](https://img.shields.io/badge/Oracle-ffffff?style=for-the-badge&logo=oracle&logoColor=000000)
+![Photoshop](https://img.shields.io/badge/Photoshop-ffffff?style=for-the-badge&logo=adobephotoshop&logoColor=000000)
+![After Effects](https://img.shields.io/badge/After_Effects-ffffff?style=for-the-badge&logo=adobeaftereffects&logoColor=000000)
+![Web3](https://img.shields.io/badge/Web3-ffffff?style=for-the-badge&logo=web3dotjs&logoColor=000000)
+![GitHub](https://img.shields.io/badge/GitHub-ffffff?style=for-the-badge)
 
 </div>
 
@@ -260,9 +260,9 @@ Shipping products end to end: React and Next.js front ends, Node and Python back
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge)](https://github.com/AnuragRoy485)
-[![Profile Views](https://komarev.com/ghpvc/?username=AnuragRoy485&style=for-the-badge&color=00d4ff&label=PROFILE+VIEWS)](https://github.com/AnuragRoy485)
-[![Years](https://img.shields.io/badge/Experience-3%2B_Years-00d4ff?style=for-the-badge&logo=codepen&logoColor=white)](https://github.com/AnuragRoy485)
+[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-ffffff?style=for-the-badge)](https://github.com/AnuragRoy485)
+[![Profile Views](https://komarev.com/ghpvc/?username=AnuragRoy485&style=for-the-badge&color=000000&label=PROFILE+VIEWS)](https://github.com/AnuragRoy485)
+[![Years](https://img.shields.io/badge/Experience-3%2B_Years-ffffff?style=for-the-badge&logo=codepen&logoColor=000000)](https://github.com/AnuragRoy485)
 
 [![Anurag's GitHub Activity Graph](./assets/github-activity-graph.svg)](https://github.com/AnuragRoy485)
 
@@ -300,12 +300,12 @@ Shipping products end to end: React and Next.js front ends, Node and Python back
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-anuragroy.tech-00E5FF?style=for-the-badge&logo=safari&logoColor=black)](https://anuragroy.tech)
-[![Email](https://img.shields.io/badge/Email-Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:anuragroy485@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-181717?style=for-the-badge)](https://github.com/AnuragRoy485)
-[![Twitter](https://img.shields.io/badge/X-AnuragRoy485-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/AnuragRoy485)
-[![Instagram](https://img.shields.io/badge/Instagram-itsmeanuragroy-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/itsmeanuragroy)
-[![Discord](https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/495859534074740736)
+[![Portfolio](https://img.shields.io/badge/Portfolio-anuragroy.tech-ffffff?style=for-the-badge&logo=safari&logoColor=000000)](https://anuragroy.tech)
+[![Email](https://img.shields.io/badge/Email-Gmail-ffffff?style=for-the-badge&logo=gmail&logoColor=000000)](mailto:anuragroy485@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-AnuragRoy485-ffffff?style=for-the-badge)](https://github.com/AnuragRoy485)
+[![Twitter](https://img.shields.io/badge/X-AnuragRoy485-ffffff?style=for-the-badge&logo=x&logoColor=000000)](https://x.com/AnuragRoy485)
+[![Instagram](https://img.shields.io/badge/Instagram-itsmeanuragroy-ffffff?style=for-the-badge&logo=instagram&logoColor=000000)](https://www.instagram.com/itsmeanuragroy)
+[![Discord](https://img.shields.io/badge/Discord-Connect-ffffff?style=for-the-badge&logo=discord&logoColor=000000)](https://discord.com/users/495859534074740736)
 
 </div>
 
