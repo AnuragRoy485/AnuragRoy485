@@ -1,64 +1,64 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 410" width="1000" height="410" role="img" aria-label="Capability matrix: OSINT &amp; Intelligence Analysis Advanced, Geopolitical &amp; IW Monitoring Proficient, Software Engineering Advanced, Cybersecurity &amp; DFIR Proficient, Data &amp; APIs Intermediate, Automation &amp; AI Proficient">
   <defs>
     <linearGradient id="mp" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#080d1c"/>
-      <stop offset="100%" stop-color="#0d0a24"/>
+      <stop offset="0%" stop-color="#050505"/>
+      <stop offset="100%" stop-color="#0b0b0b"/>
     </linearGradient>
   </defs>
-  <rect x="1" y="1" width="998" height="408" rx="14" fill="url(#mp)" stroke="#1e2a44"/>
-  <g fill="none" stroke="#00E5FF" stroke-opacity="0.45" stroke-width="2">
+  <rect x="1" y="1" width="998" height="408" rx="14" fill="url(#mp)" stroke="#2a2a2a"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.45" stroke-width="2">
     <path d="M24 42V24H42"/>
     <path d="M958 24H976V42"/>
     <path d="M24 368V386H42"/>
     <path d="M958 386H976V368"/>
   </g>
-  <text x="44" y="52" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="3" fill="#00E5FF">// CAPABILITY MATRIX</text>
-  <line x1="44" y1="66" x2="970" y2="66" stroke="#1e2a44"/>
+  <text x="44" y="52" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="3" fill="#ffffff">// CAPABILITY MATRIX</text>
+  <line x1="44" y1="66" x2="970" y2="66" stroke="#2a2a2a"/>
   <g>
-    <text x="44" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">OSINT &amp; Intelligence Analysis</text>
-    <text x="340" y="84" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Collection · Verification · Link Analysis</text>
-    <rect x="726" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="741" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="756" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="771" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="786" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="801" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="816" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="831" y="77" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="846" y="77" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="77" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="70" width="102" height="20" rx="10" fill="#00E5FF" opacity="0.14"/>
-    <text x="933" y="84" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#00E5FF">ADVANCED</text>
+    <text x="44" y="84" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">OSINT &amp; Intelligence Analysis</text>
+    <text x="340" y="84" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Collection · Verification · Link Analysis</text>
+    <rect x="726" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="831" y="77" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="846" y="77" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="77" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="70" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="84" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">ADVANCED</text>
   </g>
-  <line x1="44" y1="106" x2="970" y2="106" stroke="#1e2a44" stroke-width="1"/>
+  <line x1="44" y1="106" x2="970" y2="106" stroke="#2a2a2a" stroke-width="1"/>
   <g>
-    <text x="44" y="134" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Geopolitical &amp; IW Monitoring</text>
-    <text x="340" y="134" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Regional Tracking · Narrative Analysis</text>
-    <rect x="726" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="741" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="756" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="771" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="786" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="801" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="816" y="127" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="831" y="127" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="127" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="127" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="120" width="102" height="20" rx="10" fill="#7C4DFF" opacity="0.14"/>
-    <text x="933" y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#7C4DFF">PROFICIENT</text>
+    <text x="44" y="134" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Geopolitical &amp; IW Monitoring</text>
+    <text x="340" y="134" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Regional Tracking · Narrative Analysis</text>
+    <rect x="726" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="127" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="831" y="127" width="11" height="7" rx="1.5" fill="#262626"/><rect x="846" y="127" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="127" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="120" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="134" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">PROFICIENT</text>
   </g>
-  <line x1="44" y1="156" x2="970" y2="156" stroke="#1e2a44" stroke-width="1"/>
+  <line x1="44" y1="156" x2="970" y2="156" stroke="#2a2a2a" stroke-width="1"/>
   <g>
-    <text x="44" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Software Engineering</text>
-    <text x="340" y="184" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Frontend · Backend APIs · Full-Stack Apps</text>
-    <rect x="726" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="741" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="756" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="771" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="786" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="801" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="816" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="831" y="177" width="11" height="7" rx="1.5" fill="#00E5FF"/><rect x="846" y="177" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="177" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="170" width="102" height="20" rx="10" fill="#00E5FF" opacity="0.14"/>
-    <text x="933" y="184" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#00E5FF">ADVANCED</text>
+    <text x="44" y="184" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Software Engineering</text>
+    <text x="340" y="184" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Frontend · Backend APIs · Full-Stack Apps</text>
+    <rect x="726" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="831" y="177" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="846" y="177" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="177" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="170" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="184" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">ADVANCED</text>
   </g>
-  <line x1="44" y1="206" x2="970" y2="206" stroke="#1e2a44" stroke-width="1"/>
+  <line x1="44" y1="206" x2="970" y2="206" stroke="#2a2a2a" stroke-width="1"/>
   <g>
-    <text x="44" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Cybersecurity &amp; DFIR</text>
-    <text x="340" y="234" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Threat Analysis · Forensics · Secrets Scanning</text>
-    <rect x="726" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="741" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="756" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="771" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="786" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="801" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="816" y="227" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="831" y="227" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="227" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="227" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="220" width="102" height="20" rx="10" fill="#7C4DFF" opacity="0.14"/>
-    <text x="933" y="234" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#7C4DFF">PROFICIENT</text>
+    <text x="44" y="234" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Cybersecurity &amp; DFIR</text>
+    <text x="340" y="234" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Threat Analysis · Forensics · Secrets Scanning</text>
+    <rect x="726" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="227" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="831" y="227" width="11" height="7" rx="1.5" fill="#262626"/><rect x="846" y="227" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="227" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="220" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="234" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">PROFICIENT</text>
   </g>
-  <line x1="44" y1="256" x2="970" y2="256" stroke="#1e2a44" stroke-width="1"/>
+  <line x1="44" y1="256" x2="970" y2="256" stroke="#2a2a2a" stroke-width="1"/>
   <g>
-    <text x="44" y="284" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Data &amp; APIs</text>
-    <text x="340" y="284" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Visualization · Integration · Pipeline Design</text>
-    <rect x="726" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="741" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="756" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="771" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="786" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="801" y="277" width="11" height="7" rx="1.5" fill="#F8D847"/><rect x="816" y="277" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="831" y="277" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="277" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="277" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="270" width="102" height="20" rx="10" fill="#F8D847" opacity="0.14"/>
-    <text x="933" y="284" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#F8D847">INTERMEDIATE</text>
+    <text x="44" y="284" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Data &amp; APIs</text>
+    <text x="340" y="284" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Visualization · Integration · Pipeline Design</text>
+    <rect x="726" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="277" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="277" width="11" height="7" rx="1.5" fill="#262626"/><rect x="831" y="277" width="11" height="7" rx="1.5" fill="#262626"/><rect x="846" y="277" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="277" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="270" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="284" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">INTERMEDIATE</text>
   </g>
-  <line x1="44" y1="306" x2="970" y2="306" stroke="#1e2a44" stroke-width="1"/>
+  <line x1="44" y1="306" x2="970" y2="306" stroke="#2a2a2a" stroke-width="1"/>
   <g>
-    <text x="44" y="334" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#e6edf3">Automation &amp; AI</text>
-    <text x="340" y="334" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#8ea3c0">Scripting · Tooling · Workflow Bots</text>
-    <rect x="726" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="741" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="756" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="771" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="786" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="801" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="816" y="327" width="11" height="7" rx="1.5" fill="#7C4DFF"/><rect x="831" y="327" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="846" y="327" width="11" height="7" rx="1.5" fill="#1b2540"/><rect x="861" y="327" width="11" height="7" rx="1.5" fill="#1b2540"/>
-    <rect x="882" y="320" width="102" height="20" rx="10" fill="#7C4DFF" opacity="0.14"/>
-    <text x="933" y="334" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#7C4DFF">PROFICIENT</text>
+    <text x="44" y="334" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="17" font-weight="700" fill="#ffffff">Automation &amp; AI</text>
+    <text x="340" y="334" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="12.5" fill="#9a9a9a">Scripting · Tooling · Workflow Bots</text>
+    <rect x="726" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="741" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="756" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="771" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="786" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="801" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="816" y="327" width="11" height="7" rx="1.5" fill="#ffffff"/><rect x="831" y="327" width="11" height="7" rx="1.5" fill="#262626"/><rect x="846" y="327" width="11" height="7" rx="1.5" fill="#262626"/><rect x="861" y="327" width="11" height="7" rx="1.5" fill="#262626"/>
+    <rect x="882" y="320" width="102" height="20" rx="10" fill="#ffffff" opacity="0.14"/>
+    <text x="933" y="334" text-anchor="middle" font-family="ui-monospace,'SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace" font-size="11" letter-spacing="1" fill="#ffffff">PROFICIENT</text>
   </g>
 </svg>
